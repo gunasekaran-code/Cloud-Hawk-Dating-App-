@@ -1,0 +1,5 @@
+# Only the /api folder is reachable from the web. Everything else is denied.
+Options -Indexes
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>

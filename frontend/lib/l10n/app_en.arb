@@ -1,0 +1,783 @@
+{
+  "@@locale": "en",
+  "language": "Language",
+  "appLanguage": "App language",
+  "appLanguageHeading": "Speak your language",
+  "appLanguageSubtitle": "Amour is available in English, Tamil, Malayalam and Hindi.",
+  "deviceLanguage": "Phone’s language",
+  "deviceLanguageSubtitle": "Follow your phone’s settings",
+  "addedSpokenLanguage": "Added {language} to Languages I speak",
+  "@addedSpokenLanguage": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "languagesISpeak": "Languages I speak",
+  "languagesEditTitle": "Which languages do you speak?",
+  "languagesEditSubtitle": "We’ll show you more people you can really talk to.",
+  "speaks": "Speaks {languages}",
+  "@speaks": {
+    "placeholders": {
+      "languages": {
+        "type": "String"
+      }
+    }
+  },
+  "selectedCount": "{count} selected",
+  "@selectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "appTagline": "Meaningful connections, thoughtfully made.",
+  "welcomeTitle": "Find your person",
+  "welcomeSubtitle": "Join a community that dates with intention.",
+  "createAccount": "Create account",
+  "signIn": "Sign in",
+  "termsNotice": "By continuing you agree to our Terms and Privacy Policy.",
+  "signInTitle": "Welcome back",
+  "signInSubtitle": "Sign in with your email to continue.",
+  "email": "Email",
+  "password": "Password",
+  "passwordHint": "At least 8 characters",
+  "errEmail": "Enter a valid email address",
+  "errPassword": "Password must be at least 8 characters",
+  "forgotPassword": "Forgot password?",
+  "resetComingSoon": "Password reset is coming soon",
+  "newToAmour": "New to Amour?",
+  "createTitle": "Create your account",
+  "createSubtitle": "A few details and you’re in.",
+  "fullName": "Full name",
+  "nameHint": "Your name",
+  "confirmPassword": "Confirm password",
+  "confirmPasswordHint": "Re-enter password",
+  "errName": "Enter your name",
+  "errPasswordMismatch": "Passwords don’t match",
+  "errNetwork": "Can’t reach Amour right now. Check your connection and try again.",
+  "errServer": "Something went wrong. Please try again.",
+  "maintenanceTitle": "We’ll be right back",
+  "maintenanceBody": "Amour is getting a little upgrade. Your matches and messages are safe — check back in a few minutes.",
+  "maintenanceUntil": "Back by about {time}",
+  "@maintenanceUntil": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "checkAgain": "Check again",
+  "stillMaintenance": "Still working on it — we’ll be quick",
+  "updateTitle": "Time to update",
+  "updateBody": "This version of Amour is no longer supported. Update to keep matching — it only takes a minute.",
+  "updateNow": "Update now",
+  "versionInfo": "You have {current} · Latest {latest}",
+  "@versionInfo": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "latest": {
+        "type": "String"
+      }
+    }
+  },
+  "updateOpenFailed": "Couldn’t open the store — search for Amour in your app store",
+  "softUpdateTitle": "A new version of Amour is here",
+  "softUpdateBody": "Update for the latest features and fixes.",
+  "gameInviteTitle": "{name} wants to play Truth or Dare",
+  "@gameInviteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "gameInviteBody": "Join now and take turns — you each play on your own phone.",
+  "join": "Join",
+  "gameInviteDeclined": "We’ll let {name} know you can’t play right now",
+  "@gameInviteDeclined": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineTitle": "You’re offline",
+  "offlineBody": "Check your Wi-Fi or mobile data. Amour will pick up right where you left off once you’re back online.",
+  "offlineTipData": "Turn on Wi-Fi or mobile data",
+  "offlineTipAirplane": "Make sure Airplane mode is off",
+  "serverErrorTitle": "We can’t reach Amour",
+  "serverErrorBody": "Our servers are taking a short nap. Your matches and messages are safe — please try again in a moment.",
+  "tryAgain": "Try again",
+  "stillOffline": "Still offline — check your connection",
+  "stillServerDown": "Still can’t connect — try again in a moment",
+  "backOnline": "You’re back online",
+  "verifyEmailTitle": "Check your email",
+  "verifyEmailSubtitle": "We sent a 6-digit code to {email}. Enter it below to confirm it’s you.",
+  "@verifyEmailSubtitle": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "verifyEmailButton": "Verify email",
+  "resendCode": "Resend code",
+  "resendCodeIn": "Resend code in {seconds}s",
+  "@resendCodeIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "codeResent": "New code sent to {email}",
+  "@codeResent": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "errCode": "Enter the 6-digit code",
+  "emailVerifiedToast": "Email verified",
+  "checkSpam": "Can’t find it? Check your spam or promotions folder.",
+  "forgotTitle": "Forgot your password?",
+  "forgotSubtitle": "Enter the email you signed up with and we’ll send you a link to reset it.",
+  "sendResetLink": "Send reset link",
+  "resetSentTitle": "Check your inbox",
+  "resetSentSubtitle": "If an account exists for {email}, we’ve sent a link to reset your password. It’s valid for 1 hour.",
+  "@resetSentSubtitle": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "resendLink": "Resend link",
+  "resetLinkResent": "Reset link sent again",
+  "backToSignIn": "Back to sign in",
+  "rememberedPassword": "Remembered it?",
+  "resetTitle": "Choose a new password",
+  "resetSubtitle": "At least 8 characters, with upper- and lower-case letters and a number.",
+  "newPassword": "New password",
+  "updatePassword": "Update password",
+  "passwordUpdatedToast": "Password updated — sign in with your new password",
+  "linkExpired": "Link expired?",
+  "requestNewLink": "Request a new link",
+  "location": "Location",
+  "locationOn": "On",
+  "locationOff": "Off",
+  "locationTitle": "Find people near you",
+  "locationBody": "Amour uses your location to show you people nearby and how far away they are.",
+  "locationTipApprox": "Only your approximate area is used — never your exact address",
+  "locationTipHidden": "Others only see a distance like “3 km away”",
+  "locationTipInUse": "Used only while you’re using Amour",
+  "locationAllow": "Allow location",
+  "locationBlockedTitle": "Location access is off",
+  "locationBlockedBody": "Turn on location for Amour in your device Settings to see people near you. We’ll pick up right where you left off.",
+  "locationServiceOffTitle": "Location is turned off",
+  "locationServiceOffBody": "Your device’s location services are off. Turn them on to see people near you.",
+  "locationStepOpen": "Open Settings › Amour",
+  "locationStepAllow": "Allow location “While using the app”",
+  "locationStepServices": "Switch Location Services on",
+  "locationStepReturn": "Come back here to continue",
+  "locationOnTitle": "Location is on",
+  "locationOnBody": "Amour uses your approximate area to show people near you. You can change this any time in your device Settings.",
+  "locationBanner": "Turn on location to see people near you",
+  "turnOn": "Turn on",
+  "locationDeniedToast": "Location is needed to show people near you.",
+  "locationEnabledToast": "Location on — showing people near you",
+  "done": "Done",
+  "deleteWhyTitle": "Why are you leaving?",
+  "deleteWhySubtitle": "Your answer helps us make Amour better. It’s optional.",
+  "deleteReasonMetSomeone": "I met someone",
+  "deleteReasonBreak": "I need a break",
+  "deleteReasonNoMatches": "Not getting enough matches",
+  "deleteReasonBadExperience": "I had a bad experience",
+  "deleteReasonPrivacy": "Privacy concerns",
+  "deleteReasonOther": "Something else",
+  "deleteDetailsLabel": "Anything else? (optional)",
+  "deleteDetailsHint": "Tell us more",
+  "continueLabel": "Continue",
+  "deleteConfirmTitle": "Delete your account?",
+  "deleteConfirmSubtitle": "This is permanent and can’t be undone. You’ll lose:",
+  "deleteLoseMatches": "Your matches and conversations",
+  "deleteLoseProfile": "Your profile, photos and voice prompt",
+  "deleteLosePerks": "Any SuperCrushes and Boosts you have left",
+  "deletePasswordHint": "Enter your password to confirm",
+  "deleteForever": "Delete my account",
+  "accountDeletedToast": "Your account has been deleted",
+  "errPasswordIncorrect": "That password isn’t right",
+  "viewProfile": "View profile",
+  "unmatchName": "Unmatch {name}",
+  "@unmatchName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "unmatchTitle": "Unmatch {name}?",
+  "@unmatchTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "unmatchMessage": "You’ll disappear from each other’s matches and this chat will be deleted. This can’t be undone.",
+  "unmatch": "Unmatch",
+  "unmatchedToast": "You unmatched {name}",
+  "@unmatchedToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "alsoBlockTitle": "Block {name} too?",
+  "@alsoBlockTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "alsoBlockMessage": "Thanks for reporting. Blocking means they can’t see your profile or message you again.",
+  "notNow": "Not now",
+  "notifications": "Notifications",
+  "notificationsSpecial": "Special",
+  "notificationsActivity": "Activity",
+  "markAllRead": "Mark all as read",
+  "notificationsEmptyTitle": "You’re all caught up",
+  "notificationsEmptyMessage": "New likes, matches and messages will show up here.",
+  "agreeTerms": "I agree to the {terms} and {privacy}",
+  "@agreeTerms": {
+    "placeholders": {
+      "terms": {
+        "type": "String"
+      },
+      "privacy": {
+        "type": "String"
+      }
+    }
+  },
+  "terms": "Terms",
+  "privacyPolicy": "Privacy Policy",
+  "accountCreated": "Account created — let’s set up your profile",
+  "haveAccount": "Already have an account?",
+  "tabDiscover": "Discover",
+  "tabMatches": "Matches",
+  "tabChats": "Chats",
+  "tabProfile": "Profile",
+  "saved": "Saved",
+  "preferences": "Preferences",
+  "caughtUpTitle": "You're all caught up",
+  "caughtUpMessage": "Check back soon for new people nearby, or widen your preferences.",
+  "editPreferences": "Edit preferences",
+  "superCrushSent": "SuperCrush sent to {name} · {count} left",
+  "@superCrushSent": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rewind": "Rewind",
+  "pass": "Pass",
+  "like": "Like",
+  "kmAway": "{km} km away",
+  "@kmAway": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "stampLike": "LIKE",
+  "stampNope": "NOPE",
+  "percentMatch": "{percent}% match",
+  "@percentMatch": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "ringMatch": "match",
+  "verify": "Verify",
+  "whyYouMatch": "Why you match",
+  "matchLabelWith": "{label} with {name}",
+  "@matchLabelWith": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "matchExceptional": "Exceptional match",
+  "matchGreat": "Great match",
+  "matchGood": "Good match",
+  "matchWorthALook": "Worth a look",
+  "matchNoReasons": "Add interests, languages, relationship goals and lifestyle to your profile for sharper picks.",
+  "picksGetSmarter": "Picks get smarter as you like, skip and save.",
+  "youAndName": "You & {name}",
+  "@youAndName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "saveProfile": "Save profile",
+  "removeFromSaved": "Remove from saved",
+  "savedToast": "Saved {name} · you’ll see more people like them",
+  "@savedToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "removedToast": "Removed {name} from saved",
+  "@removedToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "listAnd": "{first} and {last}",
+  "@listAnd": {
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonInterestsFew": "You both love {list}",
+  "@reasonInterestsFew": {
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonInterestsFewDetail": "An easy first conversation starter.",
+  "reasonInterestsMany": "{count} interests in common",
+  "@reasonInterestsMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reasonInterestsManyDetail": "{list} are on both your profiles.",
+  "@reasonInterestsManyDetail": {
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonGoalsSame": "Same relationship goals",
+  "reasonGoalsSameDetail": "You’re both looking for: {goal}.",
+  "@reasonGoalsSameDetail": {
+    "placeholders": {
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonGoalsSimilar": "Similar relationship goals",
+  "reasonGoalsSimilarDetail": "You: {mine} · {name}: {theirs}.",
+  "@reasonGoalsSimilarDetail": {
+    "placeholders": {
+      "mine": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      },
+      "theirs": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonLanguages": "You both speak {languages}",
+  "@reasonLanguages": {
+    "placeholders": {
+      "languages": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonLanguagesDetail": "Chat in the language you’re most comfortable in.",
+  "reasonLifestyle": "Similar lifestyle",
+  "reasonLifestyleDetail": "Same answers on {topics}.",
+  "@reasonLifestyleDetail": {
+    "placeholders": {
+      "topics": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonPreferences": "Fits your preferences",
+  "reasonPreferencesDetail": "Matches what you picked for {topics}.",
+  "@reasonPreferencesDetail": {
+    "placeholders": {
+      "topics": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonSameCity": "Also in {city}",
+  "@reasonSameCity": {
+    "placeholders": {
+      "city": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonSameCityDetail": "{km} km away — easy to meet up.",
+  "@reasonSameCityDetail": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "reasonNearby": "Lives nearby",
+  "reasonNearbyDetail": "{km} km away in {city}.",
+  "@reasonNearbyDetail": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      },
+      "city": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonTaste": "Your type",
+  "reasonTasteDetail": "Similar to people you’ve liked who are into {list}.",
+  "@reasonTasteDetail": {
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonVerified": "Verified profile",
+  "reasonVerifiedDetail": "Photo-verified, so they are who they say they are.",
+  "topicKids": "kids",
+  "topicSmoking": "smoking",
+  "topicSport": "sport",
+  "topicDrinking": "drinking",
+  "topicFood": "food habits",
+  "itsAMatch": "It's a Match!",
+  "likeEachOther": "You and {name} like each other.",
+  "@likeEachOther": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sendMessage": "Send a message",
+  "keepDiscovering": "Keep Discovering",
+  "newMatches": "New matches",
+  "conversations": "Conversations",
+  "online": "Online",
+  "recentlyActive": "Recently active",
+  "message": "Message",
+  "betterThanHey": "Say something better than “hey”",
+  "send": "Send",
+  "matchedWith": "You matched with {name}",
+  "@matchedWith": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "icebreakers": "Icebreakers",
+  "icebreakersSubtitle": "Start with what you share. Tap one to edit it before sending.",
+  "moreIdeas": "More ideas",
+  "useIcebreaker": "Use icebreaker: {text}",
+  "@useIcebreaker": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "icebreakerTaste": "{name} is into {interest}",
+  "@icebreakerTaste": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "interest": {
+        "type": "String"
+      }
+    }
+  },
+  "icebreakerTheirInterest": "{name} loves {interest}",
+  "@icebreakerTheirInterest": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "interest": {
+        "type": "String"
+      }
+    }
+  },
+  "icebreakerJob": "{name} is a {job}",
+  "@icebreakerJob": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "job": {
+        "type": "String"
+      }
+    }
+  },
+  "icebreakerJobLine": "What’s the best part of being a {job}?",
+  "@icebreakerJobLine": {
+    "placeholders": {
+      "job": {
+        "type": "String"
+      }
+    }
+  },
+  "icebreakerInterestFallback1": "How did you get into {interest}?",
+  "@icebreakerInterestFallback1": {
+    "placeholders": {
+      "interest": {
+        "type": "String"
+      }
+    }
+  },
+  "icebreakerInterestFallback2": "What do you love most about {interest}?",
+  "@icebreakerInterestFallback2": {
+    "placeholders": {
+      "interest": {
+        "type": "String"
+      }
+    }
+  },
+  "resetPicksTitle": "Reset your picks?",
+  "resetPicksMessage": "Amour will forget your likes, skips and SuperCrushes. Saved profiles stay.",
+  "reset": "Reset",
+  "picksReset": "Your picks have been reset",
+  "savedProfiles": "Saved profiles",
+  "nothingSaved": "Nothing saved yet",
+  "nothingSavedMessage": "Tap the bookmark on a profile to keep it here. Saving also tells Amour who to show you more of.",
+  "yourPicks": "Your picks",
+  "yourPicksBody": "Discover is ranked by your profile, your preferences and who you like, skip and save.",
+  "liked": "Liked",
+  "skipped": "Skipped",
+  "drawnTo": "You’re drawn to",
+  "resetPicks": "Reset picks",
+  "settings": "Settings",
+  "sectionAccount": "Account",
+  "sectionDiscovery": "Discovery",
+  "sectionPrivacy": "Privacy & safety",
+  "sectionNotifications": "Notifications",
+  "sectionGeneral": "General",
+  "hapticFeedback": "Haptic feedback",
+  "sectionSupport": "Support",
+  "personalDetails": "Personal details",
+  "emailAndPhone": "Email & phone",
+  "blockedProfiles": "Blocked profiles",
+  "blockedCount": "{count} blocked",
+  "@blockedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "safetyCentre": "Safety centre",
+  "help": "Help",
+  "termsAndPrivacy": "Terms & privacy",
+  "showMeInDiscover": "Show me in Discover",
+  "showOnlineStatus": "Show online status",
+  "messages": "Messages",
+  "signOut": "Sign out",
+  "signOutTitle": "Sign out?",
+  "signOutMessage": "You can sign back in any time.",
+  "deleteAccount": "Delete account",
+  "version": "Version {version}",
+  "@version": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "cancel": "Cancel",
+  "back": "Back",
+  "more": "More",
+  "add": "Add",
+  "edit": "Edit",
+  "profileStrength": "Profile strength",
+  "myPhotos": "My photos",
+  "manage": "Manage",
+  "managePhotos": "Manage photos",
+  "aboutMe": "About me",
+  "addBioHint": "Add a short bio to tell people about yourself.",
+  "editProfile": "Edit profile",
+  "editPhotos": "Edit photos",
+  "about": "About",
+  "interests": "Interests",
+  "lookingFor": "Looking for: {goal}",
+  "@lookingFor": {
+    "placeholders": {
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "reportName": "Report {name}",
+  "@reportName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "blockName": "Block {name}",
+  "@blockName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "blockTitle": "Block {name}?",
+  "@blockTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "blockMessage": "They won't be able to see your profile or message you.",
+  "block": "Block",
+  "blockedToast": "{name} has been blocked",
+  "@blockedToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "voicePromptTitle": "Answer with your voice",
+  "voicePromptSubtitle": "Up to {seconds} seconds. Hearing you is the quickest way for someone to feel they know you.",
+  "@voicePromptSubtitle": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "tapToRecord": "Tap to record",
+  "recordingNow": "Recording…",
+  "stopRecording": "Stop recording",
+  "reRecord": "Re-record",
+  "deleteVoice": "Delete voice note",
+  "voiceTooShort": "Too short — say a little more",
+  "micNeeded": "Microphone access is needed to record a voice prompt.",
+  "micBlockedTitle": "Microphone access is off",
+  "micBlockedMessage": "Turn on microphone access for Amour in Settings to record voice prompts.",
+  "openSettings": "Open Settings",
+  "recordFailed": "Couldn’t record. Please try again.",
+  "playVoice": "Play voice prompt",
+  "pauseVoice": "Pause voice prompt",
+  "playFailed": "This voice note couldn’t be played.",
+  "voiceBadge": "Voice",
+  "teaserSubtitle": "Keep it short, honest and a little playful.",
+  "yourAnswer": "Your answer",
+  "captionHint": "Add a written answer (optional)",
+  "save": "Save",
+  "changePrompt": "Change prompt",
+  "teaserSaved": "Teaser saved",
+  "reasonVoice": "Recorded a voice prompt",
+  "reasonVoiceDetail": "Hear them before you match — a voice is much harder to fake than a photo.",
+  "icebreakerVoice": "{name}’s voice prompt",
+  "@icebreakerVoice": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "superCrushSentTitle": "SuperCrush Sent!",
+  "superCrushSentBody": "{name} will see you first in their Likes, highlighted.",
+  "@superCrushSentBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "superCrushesLeft": "{count, plural, =0{No SuperCrushes left} =1{1 SuperCrush left} other{{count} SuperCrushes left}}",
+  "@superCrushesLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "likesTitle": "Likes",
+  "likesYouCount": "{count, plural, =1{1 person likes you} other{{count} people like you}}",
+  "@likesYouCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "superCrushesWaiting": "{count, plural, =1{1 SuperCrush waiting} other{{count} SuperCrushes waiting}}",
+  "@superCrushesWaiting": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "likesHint": "Like them back to match instantly.",
+  "superCrushesSection": "SuperCrushes",
+  "superCrushedYou": "SuperCrushed you",
+  "likedYou": "Liked you",
+  "likeBack": "Like back",
+  "noLikesTitle": "No likes yet",
+  "noLikesMessage": "Keep discovering — when someone likes you, they'll show up here.",
+  "superCrushMatchByThem": "{name} SuperCrushed you",
+  "@superCrushMatchByThem": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "superCrushMatchByYou": "Your SuperCrush worked"
+}
