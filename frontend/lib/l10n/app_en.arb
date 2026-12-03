@@ -6,6 +6,17 @@
   "appLanguageSubtitle": "Amour is available in English, Tamil, Malayalam and Hindi.",
   "deviceLanguage": "Phone’s language",
   "deviceLanguageSubtitle": "Follow your phone’s settings",
+  "switchLanguageTitle": "Switch to {language}?",
+  "@switchLanguageTitle": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "switchToDeviceLanguageTitle": "Use your phone’s language?",
+  "switchLanguageMessage": "Menus, buttons and messages will change right away. You can switch back anytime.",
+  "switchLanguage": "Switch",
   "addedSpokenLanguage": "Added {language} to Languages I speak",
   "@addedSpokenLanguage": {
     "placeholders": {

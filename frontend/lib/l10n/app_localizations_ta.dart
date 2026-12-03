@@ -28,6 +28,21 @@ class AppLocalizationsTa extends AppLocalizations {
   String get deviceLanguageSubtitle => 'உங்கள் போன் அமைப்புகளைப் பின்பற்றும்';
 
   @override
+  String switchLanguageTitle(String language) {
+    return 'மொழியை $language ஆக மாற்றவா?';
+  }
+
+  @override
+  String get switchToDeviceLanguageTitle => 'போனின் மொழியைப் பயன்படுத்தவா?';
+
+  @override
+  String get switchLanguageMessage =>
+      'மெனுக்கள், பட்டன்கள் மற்றும் செய்திகள் உடனே மாறும். எப்போது வேண்டுமானாலும் மீண்டும் மாற்றலாம்.';
+
+  @override
+  String get switchLanguage => 'மாற்று';
+
+  @override
   String addedSpokenLanguage(String language) {
     return 'நான் பேசும் மொழிகளில் $language சேர்க்கப்பட்டது';
   }

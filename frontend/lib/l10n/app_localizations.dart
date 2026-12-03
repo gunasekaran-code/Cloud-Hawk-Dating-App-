@@ -138,6 +138,30 @@ abstract class AppLocalizations {
   /// **'Follow your phone’s settings'**
   String get deviceLanguageSubtitle;
 
+  /// No description provided for @switchLanguageTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch to {language}?'**
+  String switchLanguageTitle(String language);
+
+  /// No description provided for @switchToDeviceLanguageTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Use your phone’s language?'**
+  String get switchToDeviceLanguageTitle;
+
+  /// No description provided for @switchLanguageMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Menus, buttons and messages will change right away. You can switch back anytime.'**
+  String get switchLanguageMessage;
+
+  /// No description provided for @switchLanguage.
+  ///
+  /// In en, this message translates to:
+  /// **'Switch'**
+  String get switchLanguage;
+
   /// No description provided for @addedSpokenLanguage.
   ///
   /// In en, this message translates to:

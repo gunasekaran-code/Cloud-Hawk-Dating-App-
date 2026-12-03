@@ -64,13 +64,25 @@ void main() {
         builder: (_, __) => localizedApp(home: const LanguageScreen(), locale: appLocale.locale ?? const Locale('en'))));
     expect(find.text('App language'), findsOneWidget);
 
+    // Cancelling the confirmation sheet keeps English.
     await tester.tap(find.text('தமிழ்'));
+    await tester.pumpAndSettle();
+    expect(find.text('Switch to தமிழ்?'), findsOneWidget);
+    await tester.tap(find.text('Cancel'));
+    await tester.pumpAndSettle();
+    expect(appLocale.locale, isNull);
+
+    await tester.tap(find.text('தமிழ்'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Switch'));
     await tester.pumpAndSettle();
     expect(find.text('ஆப் மொழி'), findsOneWidget);
     expect(currentUser.languages, contains('Tamil'));
     expect(find.text('நான் பேசும் மொழிகளில் தமிழ் சேர்க்கப்பட்டது'), findsOneWidget);
 
     await tester.tap(find.text('போனின் மொழி'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('மாற்று'));
     await tester.pumpAndSettle();
     expect(appLocale.locale, isNull);
   });

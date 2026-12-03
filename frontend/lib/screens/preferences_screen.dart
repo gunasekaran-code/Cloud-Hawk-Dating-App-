@@ -42,7 +42,8 @@ class _PreferencesScreenState extends State<PreferencesScreen> {
   Future<void> _confirm() async {
     discoveryPrefs.save(showMe: showMe, ageRange: ageRange, heightRange: heightRange, filters: filters);
     Haptics.success();
-    await showModalBottomSheet(context: context, builder: (c) => const _UpdatedSheet());
+    await showModalBottomSheet(context: context, builder: (c) => const StatusSheet(title: 'Preferences updated',
+        message: 'Your preferences will be applied to future matches.', action: 'Got it'));
     if (mounted) Navigator.pop(context);
   }
 
@@ -174,28 +175,3 @@ class _PlainNumberIndicator extends RangeSliderValueIndicatorShape {
   }
 }
 
-class _UpdatedSheet extends StatelessWidget {
-  const _UpdatedSheet();
-
-  @override
-  Widget build(BuildContext context) => SafeArea(child: Padding(
-    padding: const EdgeInsets.fromLTRB(AppSpacing.xl, 0, AppSpacing.xl, AppSpacing.xl),
-    child: Column(mainAxisSize: MainAxisSize.min, children: [
-      Stack(clipBehavior: Clip.none, children: [
-        Container(width: 88, height: 88,
-            decoration: const BoxDecoration(color: AppColors.secondary, shape: BoxShape.circle),
-            child: const Icon(Icons.favorite_rounded, size: 40, color: AppColors.primary)),
-        Positioned(top: -2, right: -2, child: Container(width: 30, height: 30,
-            decoration: BoxDecoration(color: AppColors.success, shape: BoxShape.circle,
-                border: Border.all(color: AppColors.card, width: 3)),
-            child: const Icon(Icons.check_rounded, size: 16, color: AppColors.onPrimary))),
-      ]),
-      const SizedBox(height: AppSpacing.lg),
-      Text('Preferences updated', style: AppText.displaySmall, textAlign: TextAlign.center),
-      const SizedBox(height: AppSpacing.sm),
-      Text('Your preferences will be applied to future matches.',
-          style: AppText.bodyMedium.copyWith(color: AppColors.muted), textAlign: TextAlign.center),
-      const SizedBox(height: AppSpacing.xl),
-      AppButton('Got it', onPressed: () => Navigator.pop(context)),
-    ])));
-}

@@ -28,6 +28,21 @@ class AppLocalizationsMl extends AppLocalizations {
   String get deviceLanguageSubtitle => 'ഫോണിന്റെ ക്രമീകരണം പിന്തുടരുക';
 
   @override
+  String switchLanguageTitle(String language) {
+    return 'ഭാഷ $language ആക്കണോ?';
+  }
+
+  @override
+  String get switchToDeviceLanguageTitle => 'ഫോണിന്റെ ഭാഷ ഉപയോഗിക്കണോ?';
+
+  @override
+  String get switchLanguageMessage =>
+      'മെനുകളും ബട്ടണുകളും സന്ദേശങ്ങളും ഉടൻ മാറും. എപ്പോൾ വേണമെങ്കിലും തിരികെ മാറ്റാം.';
+
+  @override
+  String get switchLanguage => 'മാറ്റുക';
+
+  @override
   String addedSpokenLanguage(String language) {
     return 'ഞാൻ സംസാരിക്കുന്ന ഭാഷകളിൽ $language ചേർത്തു';
   }

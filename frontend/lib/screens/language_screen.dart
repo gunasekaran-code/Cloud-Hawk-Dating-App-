@@ -12,7 +12,16 @@ import '../widgets/verification_widgets.dart';
 class LanguageScreen extends StatelessWidget {
   const LanguageScreen({super.key});
 
-  void _choose(BuildContext context, AppLanguage? language) {
+  Future<void> _choose(BuildContext context, AppLanguage? language) async {
+    if (language?.code == appLocale.language?.code) return; // already selected
+    final l = context.l10n;
+    final ok = await showConfirmSheet(context,
+        title: language == null ? l.switchToDeviceLanguageTitle : l.switchLanguageTitle(language.nativeName),
+        message: l.switchLanguageMessage, confirm: l.switchLanguage,
+        art: language == null ? null : Text(language.glyph, style: AppText.displaySmall.copyWith(
+            fontSize: 38, height: 1, color: AppColors.primary)),
+        icon: Icons.smartphone_rounded, badge: Icons.translate_rounded);
+    if (!ok || !context.mounted) return;
     final added = appLocale.choose(language);
     if (added && language != null) {
       // The tree is still in the old language this frame, so look the new one up directly.

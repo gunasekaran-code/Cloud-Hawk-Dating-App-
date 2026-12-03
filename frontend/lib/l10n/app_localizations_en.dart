@@ -28,6 +28,21 @@ class AppLocalizationsEn extends AppLocalizations {
   String get deviceLanguageSubtitle => 'Follow your phone’s settings';
 
   @override
+  String switchLanguageTitle(String language) {
+    return 'Switch to $language?';
+  }
+
+  @override
+  String get switchToDeviceLanguageTitle => 'Use your phone’s language?';
+
+  @override
+  String get switchLanguageMessage =>
+      'Menus, buttons and messages will change right away. You can switch back anytime.';
+
+  @override
+  String get switchLanguage => 'Switch';
+
+  @override
   String addedSpokenLanguage(String language) {
     return 'Added $language to Languages I speak';
   }
